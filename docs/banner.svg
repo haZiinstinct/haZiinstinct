@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="haZii — freelance web and tool developer">
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#00a8cc"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#00a8cc"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.5" stop-color="#0a0a0f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#06060a" stop-opacity="0.85"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="cyanGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00d4ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="320" rx="24" fill="#0a0a0f"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#vignette)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- soft cyan glow behind wordmark -->
+  <ellipse cx="600" cy="122" rx="360" ry="120" fill="url(#cyanGlow)"/>
+
+  <!-- brand mark: hZ tile -->
+  <g transform="translate(600,128)">
+    <rect x="-330" y="-46" width="92" height="92" rx="20" fill="#0a0a0f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="-284" y="26" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-weight="700" font-size="52" fill="#00d4ff" filter="url(#glow)">hZ</text>
+  </g>
+
+  <!-- wordmark: ha Z ii -->
+  <g filter="url(#glow)">
+    <text x="632" y="150" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-weight="700" font-size="104" letter-spacing="-3">
+      <tspan fill="#00d4ff">ha</tspan><tspan fill="#f8fafc">Z</tspan><tspan fill="#00d4ff">ii</tspan>
+    </text>
+  </g>
+
+  <!-- accent underline -->
+  <rect x="470" y="196" width="260" height="4" rx="2" fill="url(#hero)" filter="url(#glow)"/>
+
+  <!-- tagline -->
+  <text x="600" y="248" text-anchor="middle" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="25" fill="#e2e8f0">Freelance web &amp; tool developer</text>
+  <!-- mono meta -->
+  <text x="600" y="284" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="16" fill="#00d4ff" fill-opacity="0.85" letter-spacing="0.5">// local-first apps · clean websites · based in Germany</text>
+</svg>
