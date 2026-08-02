@@ -17,12 +17,13 @@ websites for small businesses. Cyan on black, no bloat.</p>
 
 ## 🚀 Featured projects
 
-Local-first, privacy-respecting, and shipped — all three run **100&nbsp;% offline**.
+Local-first, privacy-respecting, and shipped — **no cloud, no account, no telemetry**.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 🎙️ **[VoZii](https://github.com/haZiinstinct/VoZii)** | Local AI voice-to-text for Windows — hold a hotkey, speak, and it types at your cursor. Powered by whisper.cpp, GPU-accelerated. | `Python` · `whisper.cpp` · `Ollama` |
-| 📄 **[DoZii](https://github.com/haZiinstinct/DoZii)** | Offline document analysis — understand contracts, references and official letters with a local LLM. Includes a German *Arbeitszeugnis* decoder. | `Electron` · `React` · `TypeScript` · `Ollama` |
+| 🧰 **[WinZii](https://github.com/haZiinstinct/WinZii)** | Portable Windows toolkit for IT technicians — diagnose, clean up, optimize and document, straight from a USB stick. No install, no account, no telemetry. *(German UI)* | `PowerShell` · `WPF` |
+| 📄 **[DoZii](https://github.com/haZiinstinct/DoZii)** | Offline document analysis — understand contracts, references and official letters with a local LLM. UI & AI output in 9 languages, includes a German *Arbeitszeugnis* decoder. | `Electron` · `React` · `TypeScript` · `Ollama` |
 | ⚔️ **[War Room](https://github.com/haZiinstinct/aoe4-war-room)** | An interactive counter lab for Age of Empires IV — 42k explainable unit matchups in a single HTML file. [Live demo →](https://aoe4.hazii.org) | `React` · `Vite` |
 
 ## 🧰 Tech I work with
@@ -35,6 +36,7 @@ Local-first, privacy-respecting, and shipped — all three run **100&nbsp;% offl
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0a0a0f?logo=nextdotjs&logoColor=00d4ff" />
   <img alt="Electron" src="https://img.shields.io/badge/Electron-0a0a0f?logo=electron&logoColor=00d4ff" />
   <img alt="Python" src="https://img.shields.io/badge/Python-0a0a0f?logo=python&logoColor=00d4ff" />
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-0a0a0f?logo=gnubash&logoColor=00d4ff" />
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-0a0a0f?logo=tailwindcss&logoColor=00d4ff" />
   <img alt="Vite" src="https://img.shields.io/badge/Vite-0a0a0f?logo=vite&logoColor=00d4ff" />
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-0a0a0f?logo=sqlite&logoColor=00d4ff" />
@@ -45,7 +47,7 @@ Local-first, privacy-respecting, and shipped — all three run **100&nbsp;% offl
 I help small and medium businesses across the DACH region with **websites that load fast
 and look sharp**, and I build **local-first tools** — invoicing, document workflows,
 domain-specific apps — that keep sensitive data on the user's own machine. Recent client
-work spans the automotive, landscaping and trades sectors.
+work spans the automotive, agriculture, landscaping and trades sectors.
 
 ## 📊 GitHub
 
