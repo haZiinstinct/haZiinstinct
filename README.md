@@ -22,12 +22,69 @@
 
 Shipped software built to run on **your own machine** — no cloud, no account, no subscription, no telemetry.
 
-| Project | What it does | Latest | Stack |
-| --- | --- | --- | --- |
-| 🎙️ **[VoZii](https://github.com/haZiinstinct/VoZii)** | Local AI voice-to-text for Windows — hold a hotkey, speak, and it types at your cursor. Powered by `whisper.cpp` &amp; Parakeet, GPU-accelerated, optional local Ollama cleanup, single portable `.exe`. ([Info →](https://hazii.org/tools/vozii/)) | `v1.13.0` | `Python` · `whisper.cpp` · `Ollama` |
-| 🧰 **[WinZii](https://github.com/haZiinstinct/WinZii)** | Portable Windows toolkit for IT technicians — set up, diagnose, optimize, clean up, migrate data &amp; generate PDF handover sheets straight from USB. Bilingual DE/EN, no install. ([Info →](https://hazii.org/tools/winzii/)) | `v0.7.0` | `PowerShell` · `WPF` |
-| 📄 **[DoZii](https://github.com/haZiinstinct/DoZii)** | Offline AI document analysis — decode contracts, official letters &amp; German *Arbeitszeugnisse* via local Ollama, with OCR, legal deadline radar &amp; auto-redaction. UI &amp; AI in 9 languages. ([Info →](https://hazii.org/tools/dozii/)) | `v1.5.0` | `Electron` · `React` · `TypeScript` · `Ollama` |
-| ⚔️ **[War Room](https://github.com/haZiinstinct/aoe4-war-room)** | Interactive Age of Empires IV counter learning lab — 42k explainable unit matchups in a standalone, auditable web app. ([Live →](https://aoe4.hazii.org)) | `v2.0.0` | `React` · `Vite` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="21%">Project</th>
+      <th align="left" width="55%">What it does</th>
+      <th align="left" width="24%">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        🎙️&nbsp;<a href="https://github.com/haZiinstinct/VoZii"><b>VoZii</b></a><br />
+        <sub><code>v1.13.0</code> · <a href="https://hazii.org/tools/vozii/">Info&nbsp;→</a></sub>
+      </td>
+      <td valign="top">
+        Local AI voice-to-text for Windows — hold a hotkey, speak, and it types at your cursor. GPU-accelerated (<code>whisper.cpp</code> &amp; Parakeet), optional Ollama cleanup, single portable <code>.exe</code>.
+      </td>
+      <td valign="top">
+        <code>Python</code> · <code>whisper.cpp</code><br />
+        <code>Ollama</code> · <code>Windows</code>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        🧰&nbsp;<a href="https://github.com/haZiinstinct/WinZii"><b>WinZii</b></a><br />
+        <sub><code>v0.7.0</code> · <a href="https://hazii.org/tools/winzii/">Info&nbsp;→</a></sub>
+      </td>
+      <td valign="top">
+        Portable Windows toolkit for IT technicians — set up, diagnose, optimize, clean up, migrate data &amp; generate PDF handover sheets straight from USB. Bilingual DE/EN, no install.
+      </td>
+      <td valign="top">
+        <code>PowerShell</code> · <code>WPF</code><br />
+        <code>Portable</code> · <code>Windows</code>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        📄&nbsp;<a href="https://github.com/haZiinstinct/DoZii"><b>DoZii</b></a><br />
+        <sub><code>v1.5.0</code> · <a href="https://hazii.org/tools/dozii/">Info&nbsp;→</a></sub>
+      </td>
+      <td valign="top">
+        Offline AI document analysis — decode contracts, official letters &amp; German <i>Arbeitszeugnisse</i> via local Ollama, with OCR, legal deadline radar &amp; auto-redaction. UI &amp; AI in 9 languages.
+      </td>
+      <td valign="top">
+        <code>Electron</code> · <code>React</code><br />
+        <code>TypeScript</code> · <code>Ollama</code>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        ⚔️&nbsp;<a href="https://github.com/haZiinstinct/aoe4-war-room"><b>War&nbsp;Room</b></a><br />
+        <sub><code>v2.0.0</code> · <a href="https://aoe4.hazii.org">Live&nbsp;→</a></sub>
+      </td>
+      <td valign="top">
+        Interactive Age of Empires IV counter learning lab — 42k explainable unit matchups in a standalone, responsive and auditable web app.
+      </td>
+      <td valign="top">
+        <code>React</code> · <code>Vite</code><br />
+        <code>HTML</code> · <code>Standalone</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🌐 Live Products & Client Work
 
