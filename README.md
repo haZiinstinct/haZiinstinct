@@ -36,7 +36,7 @@ Beyond open-source tools, I design and ship **custom web platforms, offline busi
 - ⚡ **[hazii.org](https://hazii.org)** — Studio website (v2.0): static Astro 7, strict CSP without `unsafe-inline`, geodesic signature object, 4.2 KB JS, WCAG AA verified.
 - 🔎 **[AnleitungsFinder](https://anleitungsfinder.de)** — Structured reference index for 3,000+ device manuals &amp; 7,700+ error codes, linking manufacturer originals instead of mirroring PDFs (`Astro 7` · `Pagefind` · automated link &amp; policy checks).
 - 🧾 **[FlowDesk](https://hazii.org/tools/flowdesk/)** — Whitelabel offline-first invoicing, quoting &amp; EÜR browser app (`Vue 3` · `IndexedDB` · DIN 5008 PDF · GoBD-compliant · optional local AI), tailored per business.
-- 🏗️ **Client Websites &amp; Brand Systems** — Fast, DSGVO-first static sites, logos &amp; print packages for trades, automotive, electronics repair, landscaping, agriculture, culture &amp; gastronomy (including [bkldienstleistungen.de](https://www.bkldienstleistungen.de), [mein-kfz-gutachter24.de](https://mein-kfz-gutachter24.de), [gcharz.com](https://www.gcharz.com), [urwuchs.com](https://urwuchs.com) &amp; [kunstkarussell.de](https://kunstkarussell.de)).
+- 🏗️ **Client Websites &amp; Brand Systems** — Fast, DSGVO-first static sites, logos &amp; print packages for trades, automotive, electronics repair, landscaping, agriculture &amp; gastronomy (including [bkldienstleistungen.de](https://www.bkldienstleistungen.de), [mein-kfz-gutachter24.de](https://mein-kfz-gutachter24.de), [gcharz.com](https://www.gcharz.com) &amp; [urwuchs.com](https://urwuchs.com)).
 
 ## 🧰 Tech Stack
 
