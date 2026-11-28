@@ -34,23 +34,23 @@ Shipped software built to run on **your own machine** — no cloud, no account, 
     <tr>
       <td valign="top">
         🎙️&nbsp;<a href="https://github.com/haZiinstinct/VoZii"><b>VoZii</b></a><br />
-        <sub><code>v1.13.0</code> · <a href="https://hazii.org/tools/vozii/">Info&nbsp;→</a></sub>
+        <sub><code>v1.14.0</code> · <a href="https://hazii.org/tools/vozii/">Info&nbsp;→</a></sub>
       </td>
       <td valign="top">
-        Local AI voice-to-text for Windows — hold a hotkey, speak, and it types at your cursor. GPU-accelerated (<code>whisper.cpp</code> &amp; Parakeet), optional Ollama cleanup, single portable <code>.exe</code>.
+        Local AI voice-to-text for Windows — hold a hotkey, speak, and it types at your cursor with live preview. <code>whisper.cpp</code> (GPU) &amp; Parakeet (fast CPU), Bluetooth idle mic release, Win&nbsp;11 clipboard privacy, optional Ollama cleanup, single 40&nbsp;MB <code>.exe</code>.
       </td>
       <td valign="top">
         <code>Python</code> · <code>whisper.cpp</code><br />
-        <code>Ollama</code> · <code>Windows</code>
+        <code>Parakeet</code> · <code>Ollama</code>
       </td>
     </tr>
     <tr>
       <td valign="top">
         🧰&nbsp;<a href="https://github.com/haZiinstinct/WinZii"><b>WinZii</b></a><br />
-        <sub><code>v0.7.0</code> · <a href="https://hazii.org/tools/winzii/">Info&nbsp;→</a></sub>
+        <sub><code>v0.8.0</code> · <a href="https://hazii.org/tools/winzii/">Info&nbsp;→</a></sub>
       </td>
       <td valign="top">
-        Portable Windows toolkit for IT technicians — set up, diagnose, optimize, clean up, migrate data &amp; generate PDF handover sheets straight from USB. Bilingual DE/EN, no install.
+        Portable Windows toolkit for IT technicians — diagnose, optimize (58 tweaks &amp; 1-click presets), clean up, remove AI bloat, migrate data &amp; repair straight from USB, with live console streaming and <code>Ctrl+K</code> search. Bilingual DE/EN, no install.
       </td>
       <td valign="top">
         <code>PowerShell</code> · <code>WPF</code><br />
@@ -63,7 +63,7 @@ Shipped software built to run on **your own machine** — no cloud, no account, 
         <sub><code>v1.5.0</code> · <a href="https://hazii.org/tools/dozii/">Info&nbsp;→</a></sub>
       </td>
       <td valign="top">
-        Offline AI document analysis — decode contracts, official letters &amp; German <i>Arbeitszeugnisse</i> via local Ollama, with OCR, legal deadline radar &amp; auto-redaction. UI &amp; AI in 9 languages.
+        Offline AI document analysis — decode contracts, official letters &amp; German <i>Arbeitszeugnisse</i> via local Ollama, with OCR, legal deadline radar &amp; auto-redaction. UI &amp; AI in 9 languages; Windows, macOS &amp; Linux.
       </td>
       <td valign="top">
         <code>Electron</code> · <code>React</code><br />
@@ -76,7 +76,7 @@ Shipped software built to run on **your own machine** — no cloud, no account, 
         <sub><code>v2.0.0</code> · <a href="https://aoe4.hazii.org">Live&nbsp;→</a></sub>
       </td>
       <td valign="top">
-        Interactive Age of Empires IV counter learning lab — 42k explainable unit matchups in a standalone, responsive and auditable web app.
+        Interactive Age of Empires IV counter learning lab (DE/EN) — 42k explainable unit matchups, drills &amp; combat rules in a standalone, auditable single-file web app.
       </td>
       <td valign="top">
         <code>React</code> · <code>Vite</code><br />
@@ -91,7 +91,7 @@ Shipped software built to run on **your own machine** — no cloud, no account, 
 Beyond open-source tools, I design and ship **custom web platforms, offline business apps, and corporate designs** across the DACH region:
 
 - ⚡ **[hazii.org](https://hazii.org)** — Studio website (v2.0): static Astro 7, strict CSP without `unsafe-inline`, geodesic signature object, 4.2 KB JS, WCAG AA verified.
-- 🔎 **[AnleitungsFinder](https://anleitungsfinder.de)** — Structured reference index for 3,000+ device manuals &amp; 7,700+ error codes, linking manufacturer originals instead of mirroring PDFs (`Astro 7` · `Pagefind` · automated link &amp; policy checks).
+- 🔎 **[AnleitungsFinder](https://anleitungsfinder.de)** — Structured reference index for 37,400+ device manuals, 5,800+ error codes &amp; 493 brands, linking manufacturer originals instead of mirroring PDFs (`Astro 7` · `Pagefind` · automated link &amp; policy checks).
 - 🧾 **[FlowDesk](https://hazii.org/tools/flowdesk/)** — Whitelabel offline-first invoicing, quoting &amp; EÜR browser app (`Vue 3` · `IndexedDB` · DIN 5008 PDF · GoBD-compliant · optional local AI), tailored per business.
 - 🏗️ **Client Websites &amp; Brand Systems** — Fast, DSGVO-first static sites, logos &amp; print packages for trades, automotive, electronics repair, landscaping, agriculture &amp; gastronomy (including [bkldienstleistungen.de](https://www.bkldienstleistungen.de), [mein-kfz-gutachter24.de](https://mein-kfz-gutachter24.de), [gcharz.com](https://www.gcharz.com) &amp; [urwuchs.com](https://urwuchs.com)).
 
